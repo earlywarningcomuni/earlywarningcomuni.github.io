@@ -1,7 +1,7 @@
 /* Service worker — Early warning dei Comuni (PWA installabile + offline).
    Strategia: network-first (dati sempre aggiornati), con fallback alla cache
    quando si è offline. La shell minima è pre-caricata all'installazione. */
-const CORE = 'ewc-core-v3-territorio';
+const CORE = 'ewc-core-v4-schede-20261201';
 const RUNTIME = 'ewc-runtime-v3-territorio';
 const CORE_ASSETS = [
   './',
@@ -20,7 +20,9 @@ const CORE_ASSETS = [
   './territorio/territorio_mappa.js?v=20261117-territorio1',
   './territorio/territorio_portale.js?v=20261117-territorio1',
   './territorio/indice.json',
-  './territorio/confini_esterni_toscana.json'
+  './territorio/confini_esterni_toscana.json',
+  './spiegazioni_comuni/scheda.css?v=20261201',
+  './spiegazioni_comuni/scheda.js?v=20261201'
 ];
 
 self.addEventListener('install', (e) => {
